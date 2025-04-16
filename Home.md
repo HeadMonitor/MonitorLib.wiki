@@ -26,4 +26,4 @@ You will also need to shade the Library into your .jar file.
 
 ## Manual Setup
 If you want to use the Library witout **Build Automation Tools** you can download the **.jar** and add it
-as a dependency in your IDE.
+as a dependency in your IDE. Make sure you extract it in your .jar file.
